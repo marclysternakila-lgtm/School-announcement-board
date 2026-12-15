@@ -176,6 +176,10 @@ textarea:focus-visible {
   color: var(--cream);
 }
 
+.btn {
+  font-family: inherit;
+}
+
 /* ===== Cards and Posts ===== */
 .card-grid {
   display: flex;
@@ -190,6 +194,17 @@ textarea:focus-visible {
   border-radius: var(--radius);
   padding: 1.25rem;
   margin-bottom: 1rem;
+}
+
+.post {
+  border-left: 6px solid var(--sage);
+}
+
+.card-grid .card,
+.contact-layout .card {
+  margin-bottom: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .post {
