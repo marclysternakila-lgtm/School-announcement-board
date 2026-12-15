@@ -23,6 +23,13 @@ body {
   line-height: 1.6;
   color: var(--ink);
   background-color: var(--cream);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
 }
 
 img {
